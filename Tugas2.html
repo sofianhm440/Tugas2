@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <style>
+      /* GENERAL */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f6fa;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* SECTION 1: MENU */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        background-color: #ffffff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      header h2 {
+        color: #6c5ce7;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #333;
+        margin-left: 20px;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #6c5ce7;
+      }
+
+      .hero-content h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+      }
+
+      .hero-content h3 {
+        font-size: 18px;
+        color: #666;
+        margin-bottom: 25px;
+      }
+
+      button {
+        display: inline-block;
+        background-color: #6c5ce7;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background-color: #4834d4;
+      }
+
+      /* GENERAL SECTION */
+      section {
+        padding: 70px 8%;
+      }
+
+      /* SECTION 2: HERO */
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+      }
+
+      .hero-content {
+        flex: 1;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+        color: #222;
+        margin-bottom: 10px;
+      }
+
+      .hero h3 {
+        color: #6c5ce7;
+        margin-bottom: 15px;
+      }
+
+      .hero p {
+        color: #666;
+        max-width: 500px;
+      }
+
+      .hero img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 20px;
+      }
+
+      /* SECTION 3: BIODATA */
+      #biodata h2,
+      #portfolio h2 {
+        text-align: center;
+        font-size: 30px;
+        margin-bottom: 30px;
+      }
+
+      .biodata-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .biodata-box {
+        background-color: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        transition: 0.3s;
+      }
+
+      .biodata-box:hover {
+        transform: translateY(-5px);
+      }
+
+      .biodata-box h3 {
+        color: #6c5ce7;
+        margin-bottom: 10px;
+      }
+
+      /* SECTION 4: PORTFOLIO */
+      .portfolio-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .portfolio-table th {
+        background-color: #6c5ce7;
+        color: white;
+        padding: 15px;
+        text-align: left;
+      }
+
+      .portfolio-table td {
+        padding: 15px;
+        border-bottom: 1px solid #eee;
+      }
+
+      .portfolio-table tr:hover {
+        background-color: #f1efff;
+      }
+
+      /* FOOTER */
+      footer {
+        text-align: center;
+        padding: 25px;
+        background-color: #222;
+        color: white;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          gap: 15px;
+        }
+
+        nav a {
+          margin: 0 8px;
+        }
+
+        .hero {
+          flex-direction: column-reverse;
+          text-align: center;
+        }
+
+        .hero h1 {
+          font-size: 32px;
+        }
+
+        .hero p {
+          margin: auto;
+        }
+
+        .biodata-container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .portfolio-table {
+          font-size: 13px;
+        }
+
+        .portfolio-table th,
+        .portfolio-table td {
+          padding: 10px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .biodata-container {
+          grid-template-columns: 1fr;
+        }
+
+        section {
+          padding: 45px 6%;
+        }
+
+        .portfolio-table {
+          font-size: 11px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- SECTION 1: MENU -->
+    <header>
+      <h2>My Portfolio</h2>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#biodata">Biodata</a>
+        <a href="#portfolio">Portfolio</a>
+      </nav>
+    </header>
+
+    <!-- SECTION 2: HERO -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Halo, Ini Adalah Website Saya!</h1>
+        <h3>
+          Saya adalah seorang yang tertarik dengan dunia teknologi, pemrograman,
+          dan pengembangan website.
+        </h3>
+        <button>Kenali Lebih Lanjut</button>
+      </div>
+
+      <div>
+        <img src="https://placehold.co/250x250" alt="Foto Profil" />
+      </div>
+    </section>
+
+    <!-- SECTION 3: BIODATA -->
+    <section id="biodata">
+      <h2>Biodata Saya</h2>
+
+      <div class="biodata-container">
+        <div class="biodata-box">
+          <h3>Nama Lengkap</h3>
+          <p>Sofyan</p>
+        </div>
+
+        <div class="biodata-box">
+          <h3>Tempat Lahir</h3>
+          <p>Jakarta</p>
+        </div>
+
+        <div class="biodata-box">
+          <h3>Tanggal Lahir</h3>
+          <p>01 Januari 2005</p>
+        </div>
+
+        <div class="biodata-box">
+          <h3>Pendidikan</h3>
+          <p>SMA</p>
+        </div>
+
+        <div class="biodata-box">
+          <h3>Email</h3>
+          <p>sofyan@email.com</p>
+        </div>
+
+        <div class="biodata-box">
+          <h3>Keahlian</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PORTFOLIO -->
+    <section id="portfolio">
+      <h2>My Portfolio</h2>
+
+      <table class="portfolio-table">
+        <tr>
+          <th>No</th>
+          <th>Nama Project</th>
+          <th>Deskripsi</th>
+          <th>Teknologi</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Personal profile Page</td>
+          <td>
+            Personal profile Page adalah halaman website yang menampilkan
+            informasi pribadi
+          </td>
+          <td>HTML, CSS</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Dynamic Page Creation</td>
+          <td>Aplikasi untuk membuat halaman web secara dinamis</td>
+          <td>HTML, CSS</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Frontend Product Management</td>
+          <td>
+            Frontend product management adalah aplikasi untuk mengelola produk
+            di sisi frontend
+          </td>
+          <td>HTML, CSS, JavaScript</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
